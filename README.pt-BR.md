@@ -181,7 +181,7 @@ Execute o script com o JAR empacotado ou com o executável nativo para Linux. El
 
 ```sh
 bash integration-tests/src/test/scripts/kubo-ipns.sh jvm integration-tests/target/quarkus-app
-bash integration-tests/src/test/scripts/kubo-ipns.sh native integration-tests/target/quarkus-nabu-integration-tests-1.0.1-runner
+bash integration-tests/src/test/scripts/kubo-ipns.sh native integration-tests/target/*-runner
 ```
 
 ### Teste de UnixFS com Kubo

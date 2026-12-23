@@ -9,7 +9,7 @@
     </parent>
     <groupId>io.quarkiverse.nabu</groupId>
     <artifactId>quarkus-nabu-parent</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>Quarkus Nabu - Parent</name>
     <description>Experimental Quarkus extension with an embedded IPFS node powered by Peergos Nabu.</description>
