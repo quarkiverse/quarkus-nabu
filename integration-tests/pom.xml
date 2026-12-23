@@ -5,7 +5,7 @@
     <parent>
         <groupId>io.quarkiverse.nabu</groupId>
         <artifactId>quarkus-nabu-parent</artifactId>
-        <version>1.0.2</version>
+        <version>999-SNAPSHOT</version>
     </parent>
     <artifactId>quarkus-nabu-integration-tests</artifactId>
     <name>Quarkus Nabu - Integration Tests</name>
