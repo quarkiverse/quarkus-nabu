@@ -27,4 +27,5 @@ jobs:
     secrets: inherit
     with:
       version: ${{github.event.inputs.tag || github.ref_name}}
+      maven_args: '-Prelease -Ddoclint=none'
       watch_release_workflow: true
