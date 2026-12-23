@@ -5,7 +5,7 @@
     <parent>
         <groupId>io.quarkiverse.nabu</groupId>
         <artifactId>quarkus-nabu-parent</artifactId>
-        <version>1.0.2-SNAPSHOT</version>
+        <version>1.0.2</version>
     </parent>
     <artifactId>quarkus-nabu-deployment</artifactId>
     <name>Quarkus Nabu - Deployment</name>
