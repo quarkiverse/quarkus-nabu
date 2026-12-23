@@ -9,11 +9,11 @@
     </parent>
     <groupId>io.quarkiverse.nabu</groupId>
     <artifactId>quarkus-nabu-parent</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>Quarkus Nabu - Parent</name>
     <description>Experimental Quarkus extension with an embedded IPFS node powered by Peergos Nabu.</description>
-    <url>https://github.com/pedropietro/quarkus-ipfs</url>
+    <url>https://github.com/quarkiverse/quarkus-nabu</url>
     <developers>
         <developer>
             <id>pedropietro</id>
@@ -29,9 +29,9 @@
     </modules>
 
     <scm child.scm.connection.inherit.append.path="false" child.scm.developerConnection.inherit.append.path="false" child.scm.url.inherit.append.path="false">
-        <connection>scm:git:https://github.com/pedropietro/quarkus-ipfs.git</connection>
-        <developerConnection>scm:git:git@github.com:pedropietro/quarkus-ipfs.git</developerConnection>
-        <url>https://github.com/pedropietro/quarkus-ipfs</url>
+        <connection>scm:git:https://github.com/quarkiverse/quarkus-nabu.git</connection>
+        <developerConnection>scm:git:git@github.com:quarkiverse/quarkus-nabu.git</developerConnection>
+        <url>https://github.com/quarkiverse/quarkus-nabu</url>
     </scm>
 
     <properties>

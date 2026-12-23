@@ -180,7 +180,7 @@ It checks publication and resolution in both directions, including a V2-only rec
 
 ```sh
 bash integration-tests/src/test/scripts/kubo-ipns.sh jvm integration-tests/target/quarkus-app
-bash integration-tests/src/test/scripts/kubo-ipns.sh native integration-tests/target/quarkus-nabu-integration-tests-1.0.1-runner
+bash integration-tests/src/test/scripts/kubo-ipns.sh native integration-tests/target/*-runner
 ```
 
 ### Verify UnixFS with Kubo
