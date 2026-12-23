@@ -1,8 +1,12 @@
 # Publish to Maven Central
 
-Quarkus Nabu uses the `io.quarkiverse.nabu` namespace. Before its first publication, arrange access to the new namespace in Central Portal. Previous releases through `1.0.1` were published as `io.github.pedropietro:quarkus-ipfs`. [Namespace verification](https://central.sonatype.org/register/namespace/)
+Quarkus Nabu uses the `io.quarkiverse.nabu` namespace. Previous releases through `1.0.1` were published as `io.github.pedropietro:quarkus-ipfs`. [Namespace verification](https://central.sonatype.org/register/namespace/)
 
 The bundle contains `quarkus-nabu`, `quarkus-nabu-deployment`, `quarkus-nabu-upstream`, and `quarkus-nabu-parent`.
+
+## Release through Quarkiverse
+
+Open a pull request from a branch in `quarkiverse/quarkus-nabu` that sets `release.current-version` in `.github/project.yml` to the release version. Set `release.next-version` to the development version after the release. Merge the pull request once the checks pass. Quarkiverse prepares the Maven reactor, creates the tag, and attests the built artifacts. Its release repository signs and publishes the artifacts, and the Perform Release run links to the deployment. [Quarkiverse release guide](https://hub.quarkiverse.io/release/)
 
 ## Publish a tagged release manually
 
