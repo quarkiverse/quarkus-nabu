@@ -6,7 +6,7 @@ Instale o Quarkus Nabu em uma aplicação Maven, armazene um bloco no nó IPFS e
 
 ## Instale a extensão
 
-O exemplo usa Quarkus Nabu `1.0.2-SNAPSHOT` com o BOM do Quarkus `4.0.0`. Siga primeiro os passos de [instalação a partir do código-fonte](#instalação-a-partir-do-código-fonte).
+O exemplo usa Quarkus Nabu `1.0.2` com o BOM do Quarkus `4.0.0`. Para usar uma compilação local, siga os passos de [instalação a partir do código-fonte](#instalação-a-partir-do-código-fonte) e use a versão desse checkout na dependência abaixo.
 
 Para criar uma aplicação, crie um diretório `ipfs-quickstart` e salve nele o `pom.xml` abaixo. Em uma aplicação Maven que já usa o BOM do Quarkus `4.0.0`, adicione `quarkus-nabu` e inclua `quarkus-rest` se ela ainda estiver ausente. Se a aplicação usa `io.github.pedropietro:quarkus-ipfs`, troque essa dependência pela do exemplo e continue usando os imports `io.quarkiverse.ipfs` e as configurações `quarkus.ipfs.*` existentes.
 
@@ -40,7 +40,7 @@ Para criar uma aplicação, crie um diretório `ipfs-quickstart` e salve nele o 
         <dependency>
             <groupId>io.quarkiverse.nabu</groupId>
             <artifactId>quarkus-nabu</artifactId>
-            <version>1.0.2-SNAPSHOT</version>
+            <version>1.0.2</version>
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>
